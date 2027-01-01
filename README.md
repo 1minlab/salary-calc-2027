@@ -26,6 +26,7 @@ python3 mini-apps/salary-calc-2027/tests/make_og.py             # og.png 재생�
 
 ## 배포 상태
 
-- 로컬 완성. **GitHub 저장소 `1minlab/salary-calc-2027`은 아직 없어 푸시하지 않음.**
-- 저장소가 생기면 `index.html`·`og.png`·`preview_*.png`를 `main`/`gh-pages` 루트에 올리고 Pages(`gh-pages / root`)를 켜면 `https://1minlab.github.io/salary-calc-2027/`로 공개된다.
+- GitHub 공개 저장소 **`1minlab/salary-calc-2027`**의 `main`·`gh-pages` 브랜치에 배포 완료(2027-01-01 18:19 KST).
+- GitHub Pages: 소스 `gh-pages / (root)` · 상태 `built` · 공개 URL **https://1minlab.github.io/salary-calc-2027/** (HTTP 200, 라이브 `index.html`·`og.png` SHA-256 로컬 원본과 일치).
+- 1minlab 통합 허브(`https://1minlab.github.io/1minlab-hub/`)에 10번째 툴(LIVE 10/10)로 등재.
 - Pickle 미니앱 등록(`mini-app create mini-apps/salary-calc-2027/index.html --icon 🧮`)은 아직 하지 않음.
