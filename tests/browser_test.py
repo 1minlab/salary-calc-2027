@@ -250,8 +250,8 @@ def run_view(browser, port, width, height, label, save_prefix=None):
         "https://1minlab.github.io/1minlab-hub/",
         "https://github.com/1minlab",
         "https://www.instagram.com/oneul1mineng/",
-        "https://kmong.com/gig/961568",
-        "https://kmong.com/gig/1006689",
+        "https://kmong.com/self-marketing/961568/j9PqBYVgxt",
+        "https://kmong.com/self-marketing/1006689/qEWNgo1c9G",
     ]:
         ok(need in links, f"{label} 링크 존재 {need}")
 

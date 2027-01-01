@@ -285,7 +285,7 @@ check('canonical 설정', html.includes('<link rel="canonical" href="https://1mi
 check('푸터 저작권 문구', /© 2027\s*<a[^>]+1minlab-hub[^>]*>1minlab<\/a>\s*·\s*<a[^>]+github\.com\/1minlab[^>]*>GitHub<\/a>\s*·\s*<a[^>]+instagram\.com\/oneul1mineng[^>]*>Instagram<\/a>/.test(html));
 check('관련 링크: 연말정산 간이 계산기', html.includes('https://1minlab.github.io/yearend-tax-calc/'));
 check('관련 링크: 1월 혜택 필터(200 주소)', html.includes('https://1minlab.github.io/benefit-filter-2027/'));
-check('관련 링크: 크몽 전자책 2종(200 주소)', html.includes('https://kmong.com/gig/961568') && html.includes('https://kmong.com/gig/1006689'));
+check('관련 링크: 크몽 전자책 2종(200 주소)', html.includes('https://kmong.com/self-marketing/961568/j9PqBYVgxt') && html.includes('https://kmong.com/self-marketing/1006689/qEWNgo1c9G'));
 const PRIVATE_WORDS = ['\uC11C\uD604\uCCA0', '\uD604\uCCA0', String.fromCharCode(106, 111, 115, 101, 112, 104, 115, 101, 111)];
 check('실명·개인계정 미노출', !PRIVATE_WORDS.some(w => html.toLowerCase().includes(w.toLowerCase())));
 check('공식 수치 화면 표기', ['10,700', '7.19%', '13.90%', '68,480', '70,568', '2026.2.27', '간이세액표'].every(s => html.includes(s)));

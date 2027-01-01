@@ -66,7 +66,7 @@
 - 대한민국 정책브리핑 — 소득세 과표구간·식대 비과세 발표(2026-12-29) — https://www.korea.kr/news/policyNewsView.do?newsId=148978926
 - 보조 확인: 연합뉴스 2027 최저임금 확정(2026-08-05) https://www.yna.co.kr/view/AKR20260804125500530 · MONOLINE 2027 4대보험료(2026-12-31) https://mag.inmybest.com/2027-four-insurances-january-paycheck/ · 프리그래머 실업급여 상·하한(2026-12-29) https://freegramer.tistory.com/40 · 가난한 박과장 간이세액표 80·100·120%(2026-12-31) https://sungprofile.cloud/money/guide/salary-withholding-tax-rate-adjust-80-120-percent-2027/ · 창의회계법인 식대 25만원 계획(2026-12-30) https://changeui.co.kr/sub/insight/news.php?bid=6&idx=2118&mode=view
 - 관련 1minlab 도구(HTTP 200 확인, 2027-01-01): https://1minlab.github.io/yearend-tax-calc/ · https://1minlab.github.io/benefit-filter-2027/ · https://1minlab.github.io/1minlab-hub/
-- 크몽 전자책(HTTP 200 확인): https://kmong.com/gig/961568 (직장인 연말정산 세액공제 치트시트 PDF 2종) · https://kmong.com/gig/1006689 (2027 올인원 가계부 세금·생활비 습관 엑셀 세트)
+- 크몽 전자책(HTTP 200 확인): https://kmong.com/self-marketing/961568/j9PqBYVgxt (직장인 연말정산 세액공제 치트시트 PDF 2종) · https://kmong.com/self-marketing/1006689/qEWNgo1c9G (2027 올인원 가계부 세금·생활비 습관 엑셀 세트)
 
 ## 6. 미확정·근사 항목 (화면 표시)
 
